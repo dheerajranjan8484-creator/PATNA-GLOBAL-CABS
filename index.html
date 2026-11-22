@@ -1,0 +1,931 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081a32">
+
+<title>Patna Global Cabs | Premium Travel & Taxi Service</title>
+<meta name="description" content="Book local taxis, airport transfers and outstation rides with Patna Global Cabs in Patna, Bihar.">
+
+<style>
+:root {
+  --navy: #081a32;
+  --navy2: #102b4c;
+  --gold: #dcb56b;
+  --cream: #f7f5f0;
+  --white: #ffffff;
+  --text: #253247;
+  --muted: #778397;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; }
+
+/* TOP BAR */
+
+.topbar {
+  background: #051225;
+  color: #e7eaf0;
+  padding: 8px 6%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+}
+
+/* HEADER */
+
+header {
+  background: var(--navy);
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.logo {
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.brand h1 {
+  color: var(--gold);
+  font-size: 21px;
+  letter-spacing: 1px;
+}
+
+.brand p {
+  color: #dce3ed;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-phone {
+  color: white;
+  font-weight: bold;
+}
+
+.lang-btn {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  background: transparent;
+  padding: 9px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* NAVIGATION */
+
+nav {
+  background: var(--navy2);
+  padding: 13px 5%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+nav a {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav a:hover { color: var(--gold); }
+
+/* HERO */
+
+.hero {
+  min-height: 570px;
+  background:
+    linear-gradient(90deg, #07182eea 0%, #07182e99 55%, #07182e44 100%),
+    url("https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1800")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.12;
+  margin: 18px 0;
+}
+
+.hero h2 span { color: var(--gold); }
+
+.hero p {
+  color: #e0e5ed;
+  max-width: 500px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 13px 23px;
+  border-radius: 4px;
+  font-weight: bold;
+  border: 1px solid var(--gold);
+  cursor: pointer;
+  margin: 5px 5px 5px 0;
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border-color: white;
+}
+
+/* BOOKING PANEL */
+
+.booking-wrap {
+  padding: 0 6%;
+  margin-top: -45px;
+  position: relative;
+  z-index: 2;
+}
+
+.booking-panel {
+  background: white;
+  max-width: 1150px;
+  margin: auto;
+  padding: 28px;
+  box-shadow: 0 12px 40px #10233b20;
+  border-radius: 8px;
+}
+
+.booking-panel h2 {
+  color: var(--navy);
+  margin-bottom: 18px;
+  font-size: 22px;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 7px;
+  color: var(--navy);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9dee7;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.booking-panel button {
+  margin-top: 20px;
+  width: 100%;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 85px 7%;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-head small {
+  color: #a27b3c;
+  letter-spacing: 3px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.section-head h2 {
+  color: var(--navy);
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-top: 8px;
+}
+
+.section-head p {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.about-image {
+  width: 100%;
+  min-height: 340px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.about-text h2 {
+  font-family: Georgia, serif;
+  color: var(--navy);
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.about-text p { color: var(--muted); }
+
+/* SERVICES */
+
+.services {
+  background: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: var(--cream);
+  padding: 30px 22px;
+  border-radius: 6px;
+  border-bottom: 3px solid var(--gold);
+  transition: .25s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-icon {
+  font-size: 35px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  margin: 12px 0 7px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* FLEET */
+
+.fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.fleet-card {
+  background: white;
+  padding: 25px 15px;
+  text-align: center;
+  border-radius: 7px;
+  box-shadow: 0 5px 25px #00000009;
+}
+
+.fleet-card .car {
+  font-size: 55px;
+}
+
+.fleet-card h3 {
+  color: var(--navy);
+  margin-top: 12px;
+}
+
+/* SAFETY */
+
+.safety {
+  background: var(--navy);
+  color: white;
+}
+
+.safety .section-head h2 { color: white; }
+
+.safety .section-head p { color: #c1ccdb; }
+
+.safety-card {
+  text-align: center;
+  padding: 25px;
+  border: 1px solid #ffffff25;
+  border-radius: 7px;
+}
+
+.safety-card .service-icon { color: var(--gold); }
+
+.safety-card h3 {
+  color: var(--gold);
+  margin: 12px 0;
+}
+
+/* CONTACT */
+
+.contact-box {
+  max-width: 750px;
+  margin: auto;
+  text-align: center;
+  background: white;
+  padding: 40px 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 30px #00000010;
+}
+
+.contact-box h3 {
+  color: var(--navy);
+  font-size: 26px;
+}
+
+.contact-box p {
+  color: var(--muted);
+  margin: 8px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #051225;
+  color: #d2d9e4;
+  padding: 45px 7% 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 35px;
+  margin-bottom: 35px;
+}
+
+footer h3 {
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+footer a {
+  display: block;
+  color: #d2d9e4;
+  margin: 7px 0;
+  font-size: 14px;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff20;
+  padding-top: 18px;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  background: #20bd5a;
+  color: white;
+  padding: 14px 19px;
+  border-radius: 40px;
+  font-weight: bold;
+  box-shadow: 0 5px 18px #0004;
+  z-index: 10;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 750px) {
+  .topbar { justify-content: center; }
+
+  header { padding: 13px 4%; }
+
+  .brand h1 { font-size: 17px; }
+
+  .logo {
+    width: 53px;
+    height: 53px;
+  }
+
+  .header-phone { display: none; }
+
+  nav { gap: 15px; }
+
+  nav a { font-size: 12px; }
+
+  .hero {
+    min-height: 480px;
+    padding: 55px 7%;
+  }
+
+  .hero h2 { font-size: 39px; }
+
+  .booking-grid { grid-template-columns: 1fr; }
+
+  section { padding: 60px 6%; }
+
+  .section-head h2 { font-size: 29px; }
+
+  .about-grid { grid-template-columns: 1fr; }
+
+  .grid { grid-template-columns: 1fr 1fr; }
+
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+@media(max-width: 400px) {
+  .grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+  <span data-en="Patna, Bihar, India" data-hi="पटना, बिहार, भारत">
+    Patna, Bihar, India
+  </span>
+  <span>Call: 9155933619</span>
+</div>
+
+<!-- HEADER -->
+
+<header>
+  <div class="brand">
+    <img src="logo.jpeg" class="logo" alt="Patna Global Cabs Logo">
+    <div>
+      <h1>Patna Global Cabs</h1>
+      <p>PREMIUM TRAVEL EXPERIENCE</p>
+    </div>
+  </div>
+
+  <div class="header-right">
+    <a class="header-phone" href="tel:9155933619">
+      +91 91559 33619
+    </a>
+    <button class="lang-btn" onclick="changeLanguage()">हिंदी</button>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <a href="#home" data-en="HOME" data-hi="होम">HOME</a>
+  <a href="#about" data-en="ABOUT" data-hi="हमारे बारे में">ABOUT</a>
+  <a href="#services" data-en="SERVICES" data-hi="सेवाएँ">SERVICES</a>
+  <a href="#fleet" data-en="OUR FLEET" data-hi="हमारी गाड़ियाँ">OUR FLEET</a>
+  <a href="#safety" data-en="SAFETY" data-hi="सुरक्षा">SAFETY</a>
+  <a href="#contact" data-en="CONTACT" data-hi="संपर्क">CONTACT</a>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">DISCOVER COMFORT. TRAVEL BETTER.</div>
+
+    <h2>
+      Travel Beyond<br>
+      <span>Expectations.</span>
+    </h2>
+
+    <p data-en="Experience comfortable journeys with Patna Global Cabs. Local travel, airport transfers and outstation journeys."
+       data-hi="पटना ग्लोबल कैब्स के साथ आरामदायक यात्रा का अनुभव करें। लोकल ट्रैवल, एयरपोर्ट ट्रांसफर और आउटस्टेशन सेवाएँ।">
+      Experience comfortable journeys with Patna Global Cabs.
+      Local travel, airport transfers and outstation journeys.
+    </p>
+
+    <a href="#booking" class="btn"
+       data-en="BOOK YOUR RIDE"
+       data-hi="अपनी कैब बुक करें">BOOK YOUR RIDE</a>
+
+    <a href="tel:9155933619" class="btn btn-outline"
+       data-en="CALL US"
+       data-hi="कॉल करें">CALL US</a>
+  </div>
+</div>
+
+<!-- BOOKING -->
+
+<div class="booking-wrap" id="booking">
+  <div class="booking-panel">
+
+    <h2 data-en="Plan Your Journey"
+        data-hi="अपनी यात्रा की योजना बनाएँ">
+      Plan Your Journey
+    </h2>
+
+    <form id="bookingForm">
+
+      <div class="booking-grid">
+
+        <div class="field">
+          <label data-en="Pickup Location" data-hi="पिकअप स्थान">Pickup Location</label>
+          <input id="pickup" required placeholder="Enter pickup location">
+        </div>
+
+        <div class="field">
+          <label data-en="Drop Location" data-hi="ड्रॉप स्थान">Drop Location</label>
+          <input id="drop" required placeholder="Enter drop location">
+        </div>
+
+        <div class="field">
+          <label data-en="Journey Date" data-hi="यात्रा की तारीख">Journey Date</label>
+          <input type="date" id="date" required>
+        </div>
+
+        <div class="field">
+          <label data-en="Vehicle Type" data-hi="गाड़ी का प्रकार">Vehicle Type</label>
+          <select id="vehicle" required>
+            <option value="">Select Vehicle</option>
+            <option>Sedan</option>
+            <option>SUV</option>
+            <option>Innova</option>
+            <option>Ertiga</option>
+            <option>Tempo Traveller</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label data-en="Your Name" data-hi="आपका नाम">Your Name</label>
+          <input id="name" required placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+          <label data-en="Mobile Number" data-hi="मोबाइल नंबर">Mobile Number</label>
+          <input id="phone" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit mobile number">
+        </div>
+
+      </div>
+
+      <button type="submit" class="btn"
+        data-en="CONTINUE ON WHATSAPP"
+        data-hi="व्हाट्सऐप पर आगे बढ़ें">
+        CONTINUE ON WHATSAPP
+      </button>
+
+    </form>
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="about-grid">
+
+    <img class="about-image"
+      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000"
+      alt="Travel destination">
+
+    <div class="about-text">
+      <div class="eyebrow">ABOUT OUR COMPANY</div>
+
+      <h2 data-en="A Better Way to Travel"
+          data-hi="यात्रा का एक बेहतर अनुभव">
+        A Better Way to Travel
+      </h2>
+
+      <p data-en="Patna Global Cabs is focused on providing convenient travel options in Patna, Bihar. Choose from our vehicle range for local journeys, airport transfers and outstation travel."
+         data-hi="पटना ग्लोबल कैब्स पटना, बिहार में सुविधाजनक यात्रा विकल्प प्रदान करने पर केंद्रित है। लोकल यात्रा, एयरपोर्ट ट्रांसफर और आउटस्टेशन यात्रा के लिए अपनी पसंद की गाड़ी चुनें।">
+        Patna Global Cabs is focused on providing convenient
+        travel options in Patna, Bihar. Choose from our vehicle
+        range for local journeys, airport transfers and
+        outstation travel.
+      </p>
+
+      <br>
+      <a href="#services" class="btn"
+         data-en="EXPLORE SERVICES"
+         data-hi="सेवाएँ देखें">EXPLORE SERVICES</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+  <div class="section-head">
+    <small>WHAT WE OFFER</small>
+    <h2 data-en="Our Services" data-hi="हमारी सेवाएँ">Our Services</h2>
+    <p data-en="Travel solutions designed around your journey."
+       data-hi="आपकी यात्रा के लिए सुविधाजनक विकल्प।">
+      Travel solutions designed around your journey.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <div class="service-card">
+      <div class="service-icon">🚕</div>
+      <h3>Local Taxi</h3>
+      <p>Convenient city travel within Patna.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">✈️</div>
+      <h3>Airport Transfers</h3>
+      <p>Airport pickup and drop enquiries.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🌍</div>
+      <h3>Outstation Trips</h3>
+      <p>Plan journeys to destinations outside Patna.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">👨‍👩‍👧‍👦</div>
+      <h3>Family Travel</h3>
+      <p>Vehicle options for family journeys.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">💼</div>
+      <h3>Business Travel</h3>
+      <p>Enquire about travel for business needs.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🚌</div>
+      <h3>Group Travel</h3>
+      <p>Tempo Traveller options for group journeys.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FLEET -->
+
+<section id="fleet">
+
+  <div class="section-head">
+    <small>TRAVEL YOUR WAY</small>
+    <h2>Our Fleet</h2>
+    <p>Choose a vehicle for your journey.</p>
+  </div>
+
+  <div class="fleet-grid">
+
+    <div class="fleet-card">
+      <div class="car">🚘</div>
+      <h3>Sedan</h3>
+      <p>Comfortable travel option</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">🚙</div>
+      <h3>SUV</h3>
+      <p>Spacious travel option</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">🚐</div>
+      <h3>Innova</h3>
+      <p>Family travel option</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">🚐</div>
+      <h3>Ertiga</h3>
+      <p>Comfortable group travel</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">🚌</div>
+      <h3>Tempo Traveller</h3>
+      <p>Group journey option</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SAFETY -->
+
+<section class="safety" id="safety">
+
+  <div class="section-head">
+    <small>TRAVEL WITH CONFIDENCE</small>
+    <h2>Your Safety Matters</h2>
+    <p>We believe every journey should be planned with care.</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="safety-card">
+      <div class="service-icon">🛡️</div>
+      <h3>Safety First</h3>
+      <p>Passenger safety is an important priority.</p>
+    </div>
+
+    <div class="safety-card">
+      <div class="service-icon">🚘</div>
+      <h3>Vehicle Care</h3>
+      <p>We emphasize vehicle condition and cleanliness.</p>
+    </div>
+
+    <div class="safety-card">
+      <div class="service-icon">🤝</div>
+      <h3>Customer Support</h3>
+      <p>Contact us for booking assistance and enquiries.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+  <div class="section-head">
+    <small>GET IN TOUCH</small>
+    <h2>Contact Our Team</h2>
+    <p>We are ready to receive your travel enquiry.</p>
+  </div>
+
+  <div class="contact-box">
+    <h3>Patna Global Cabs</h3>
+    <p>📍 Patna, Bihar, India</p>
+    <p>📞 +91 91559 33619</p>
+    <p>💬 WhatsApp Booking Enquiries</p>
+
+    <a href="tel:9155933619" class="btn">CALL NOW</a>
+
+    <a href="https://wa.me/919155933619"
+       class="btn">WHATSAPP</a>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-grid">
+
+    <div>
+      <h3>Patna Global Cabs</h3>
+      <p>Your Journey, Our Responsibility.</p>
+      <p>Premium Travel Experience in Patna, Bihar.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Services</a>
+      <a href="#fleet">Our Fleet</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <a href="tel:9155933619">9155933619</a>
+      <a href="https://wa.me/919155933619">WhatsApp</a>
+      <p>Patna, Bihar, India</p>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    © 2026 Patna Global Cabs. All Rights Reserved.
+  </div>
+
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919155933619"
+   target="_blank"
+   rel="noopener">
+   WhatsApp
+</a>
+
+<script>
+
+/* LANGUAGE SWITCH */
+
+let currentLanguage = "en";
+
+function changeLanguage() {
+  currentLanguage = currentLanguage === "en" ? "hi" : "en";
+
+  document.querySelectorAll("[data-en]").forEach(element => {
+    element.textContent =
+      element.getAttribute("data-" + currentLanguage);
+  });
+
+  document.querySelector(".lang-btn").textContent =
+    currentLanguage === "en" ? "हिंदी" : "English";
+
+  document.documentElement.lang = currentLanguage;
+}
+
+/* BOOKING FORM */
+
+document.getElementById("bookingForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const pickup = document.getElementById("pickup").value.trim();
+  const drop = document.getElementById("drop").value.trim();
+  const date = document.getElementById("date").value;
+  const vehicle = document.getElementById("vehicle").value;
+
+  const message =
+`Hello Patna Global Cabs,
+
+I want to enquire about a cab booking.
+
+Name: ${name}
+Mobile: ${phone}
+Pickup: ${pickup}
+Drop: ${drop}
+Date: ${date}
+Vehicle: ${vehicle}
+
+Please contact me regarding availability and fare.`;
+
+  const url =
+    "https://wa.me/919155933619?text=" +
+    encodeURIComponent(message);
+
+  window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
