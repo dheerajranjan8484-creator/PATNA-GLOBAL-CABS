@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#081a32">
 
-<title>Patna Global Cabs | Premium Travel & Taxi Service</title>
-<meta name="description" content="Book local taxis, airport transfers and outstation rides with Patna Global Cabs in Patna, Bihar.">
+<title>Patna Global Cabs & Photography | DKR SINGH | patnaglobalcabs.in</title>
+<meta name="description" content="Book wedding cars, local taxis, airport transfers, luxury vehicles and wedding/event photography services with Patna Global Cabs (DKR SINGH, UDYAM-BR-24-0061772) in Patna, Bihar.">
 
 <style>
 :root {
@@ -45,9 +44,27 @@ a { text-decoration: none; }
   padding: 8px 6%;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
   font-size: 12px;
+}
+
+.topbar-left {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.udyam-tag {
+  background: #102b4c;
+  color: var(--gold);
+  border: 1px solid #dcb56b55;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
 }
 
 /* HEADER */
@@ -81,6 +98,14 @@ header {
   letter-spacing: 1px;
 }
 
+.brand .owner-badge {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
 .brand p {
   color: #dce3ed;
   font-size: 11px;
@@ -91,6 +116,7 @@ header {
   display: flex;
   align-items: center;
   gap: 15px;
+  flex-wrap: wrap;
 }
 
 .header-phone {
@@ -115,7 +141,7 @@ nav {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 28px;
+  gap: 24px;
 }
 
 nav a {
@@ -141,13 +167,13 @@ nav a:hover { color: var(--gold); }
 }
 
 .hero-content {
-  max-width: 650px;
+  max-width: 680px;
 }
 
 .eyebrow {
   color: var(--gold);
   text-transform: uppercase;
-  letter-spacing: 4px;
+  letter-spacing: 3px;
   font-size: 12px;
   font-weight: bold;
 }
@@ -163,7 +189,7 @@ nav a:hover { color: var(--gold); }
 
 .hero p {
   color: #e0e5ed;
-  max-width: 500px;
+  max-width: 540px;
   margin-bottom: 25px;
 }
 
@@ -216,7 +242,7 @@ nav a:hover { color: var(--gold); }
 
 .booking-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 14px;
 }
 
@@ -299,6 +325,16 @@ section {
 
 .about-text p { color: var(--muted); }
 
+.credential-note {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: white;
+  border-left: 3px solid var(--gold);
+  border-radius: 4px;
+  font-size: 13px;
+  color: var(--navy);
+}
+
 /* SERVICES */
 
 .services {
@@ -337,7 +373,7 @@ section {
   font-size: 14px;
 }
 
-/* FLEET */
+/* FLEET & PHOTOGRAPHY */
 
 .fleet-grid {
   display: grid;
@@ -360,6 +396,12 @@ section {
 .fleet-card h3 {
   color: var(--navy);
   margin-top: 12px;
+}
+
+.fleet-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 4px;
 }
 
 /* SAFETY */
@@ -390,11 +432,11 @@ section {
 /* CONTACT */
 
 .contact-box {
-  max-width: 750px;
+  max-width: 780px;
   margin: auto;
   text-align: center;
   background: white;
-  padding: 40px 25px;
+  padding: 40px 28px;
   border-radius: 8px;
   box-shadow: 0 5px 30px #00000010;
 }
@@ -407,6 +449,26 @@ section {
 .contact-box p {
   color: var(--muted);
   margin: 8px;
+}
+
+.contact-meta {
+  margin: 18px auto 22px;
+  padding: 16px;
+  background: var(--cream);
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+.contact-meta p {
+  color: var(--navy);
+  margin: 6px 0;
+}
+
+.contact-meta a {
+  color: #102b4c;
+  font-weight: bold;
+  text-decoration: underline;
 }
 
 /* FOOTER */
@@ -436,6 +498,17 @@ footer a {
   font-size: 14px;
 }
 
+footer a:hover {
+  color: var(--gold);
+}
+
+.footer-udyam {
+  color: var(--gold);
+  font-size: 12px;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
 .copyright {
   border-top: 1px solid #ffffff20;
   padding-top: 18px;
@@ -460,8 +533,13 @@ footer a {
 
 /* RESPONSIVE */
 
+@media(max-width: 980px) {
+  .booking-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media(max-width: 750px) {
-  .topbar { justify-content: center; }
+  .topbar { justify-content: center; text-align: center; }
+  .topbar-left { justify-content: center; }
 
   header { padding: 13px 4%; }
 
@@ -509,9 +587,15 @@ footer a {
 <!-- TOP BAR -->
 
 <div class="topbar">
-  <span data-en="Patna, Bihar, India" data-hi="पटना, बिहार, भारत">
-    Patna, Bihar, India
-  </span>
+  <div class="topbar-left">
+    <span data-en="DKR SINGH — Patna, Bihar, India" data-hi="डीकेआर सिंह (DKR SINGH) — पटना, बिहार, भारत">
+      DKR SINGH — Patna, Bihar, India
+    </span>
+    <span class="udyam-tag">UDYAM-BR-24-0061772</span>
+    <a href="https://patnaglobalcabs.in" target="_blank" rel="noopener" style="color: #dcb56b; font-weight: bold;">
+      patnaglobalcabs.in
+    </a>
+  </div>
   <span>Call: 9155933619</span>
 </div>
 
@@ -522,7 +606,8 @@ footer a {
     <img src="logo.jpeg" class="logo" alt="Patna Global Cabs Logo">
     <div>
       <h1>Patna Global Cabs</h1>
-      <p>PREMIUM TRAVEL EXPERIENCE</p>
+      <div class="owner-badge" data-en="Founded by DKR SINGH" data-hi="संस्थापक: डीकेआर सिंह (DKR SINGH)">Founded by DKR SINGH</div>
+      <p data-en="CABS, WEDDING CARS & PHOTOGRAPHY" data-hi="कैब्स, शादी की कारें और फोटोग्राफी">CABS, WEDDING CARS &amp; PHOTOGRAPHY</p>
     </div>
   </div>
 
@@ -540,7 +625,8 @@ footer a {
   <a href="#home" data-en="HOME" data-hi="होम">HOME</a>
   <a href="#about" data-en="ABOUT" data-hi="हमारे बारे में">ABOUT</a>
   <a href="#services" data-en="SERVICES" data-hi="सेवाएँ">SERVICES</a>
-  <a href="#fleet" data-en="OUR FLEET" data-hi="हमारी गाड़ियाँ">OUR FLEET</a>
+  <a href="#fleet" data-en="ALL CARS" data-hi="सभी गाड़ियाँ">ALL CARS</a>
+  <a href="#photography" data-en="PHOTOGRAPHY" data-hi="फोटोग्राफी">PHOTOGRAPHY</a>
   <a href="#safety" data-en="SAFETY" data-hi="सुरक्षा">SAFETY</a>
   <a href="#contact" data-en="CONTACT" data-hi="संपर्क">CONTACT</a>
 </nav>
@@ -549,22 +635,21 @@ footer a {
 
 <div class="hero" id="home">
   <div class="hero-content">
-    <div class="eyebrow">DISCOVER COMFORT. TRAVEL BETTER.</div>
+    <div class="eyebrow" data-en="DKR SINGH • WEDDING CARS • PHOTOGRAPHY • TAXI SERVICES" data-hi="डीकेआर सिंह • शादी की कारें • फोटोग्राफी • टैक्सी सेवाएँ">DKR SINGH • WEDDING CARS • PHOTOGRAPHY • TAXI SERVICES</div>
 
     <h2>
-      Travel Beyond<br>
-      <span>Expectations.</span>
+      Travel &amp; Capture<br>
+      <span>Unforgettable Moments.</span>
     </h2>
 
-    <p data-en="Experience comfortable journeys with Patna Global Cabs. Local travel, airport transfers and outstation journeys."
-       data-hi="पटना ग्लोबल कैब्स के साथ आरामदायक यात्रा का अनुभव करें। लोकल ट्रैवल, एयरपोर्ट ट्रांसफर और आउटस्टेशन सेवाएँ।">
-      Experience comfortable journeys with Patna Global Cabs.
-      Local travel, airport transfers and outstation journeys.
+    <p data-en="Complete travel and event solutions in Patna, Bihar by DKR SINGH. Book wedding cars, luxury rides, outstation cabs along with professional wedding and event photography."
+       data-hi="डीकेआर सिंह (DKR SINGH) द्वारा पटना, बिहार में संपूर्ण यात्रा और इवेंट समाधान। शादी की कारें, लग्ज़री सवारी, आउटस्टेशन कैब और प्रोफेशनल फोटोग्राफी एक ही जगह बुक करें।">
+      Complete travel and event solutions in Patna, Bihar by DKR SINGH. Book wedding cars, luxury rides, outstation cabs along with professional wedding and event photography.
     </p>
 
     <a href="#booking" class="btn"
-       data-en="BOOK YOUR RIDE"
-       data-hi="अपनी कैब बुक करें">BOOK YOUR RIDE</a>
+       data-en="BOOK NOW"
+       data-hi="अभी बुक करें">BOOK NOW</a>
 
     <a href="tel:9155933619" class="btn btn-outline"
        data-en="CALL US"
@@ -577,9 +662,9 @@ footer a {
 <div class="booking-wrap" id="booking">
   <div class="booking-panel">
 
-    <h2 data-en="Plan Your Journey"
-        data-hi="अपनी यात्रा की योजना बनाएँ">
-      Plan Your Journey
+    <h2 data-en="Enquire for Car Booking or Photography"
+        data-hi="कार बुकिंग या फोटोग्राफी के लिए पूछताछ करें">
+      Enquire for Car Booking or Photography
     </h2>
 
     <form id="bookingForm">
@@ -587,29 +672,54 @@ footer a {
       <div class="booking-grid">
 
         <div class="field">
-          <label data-en="Pickup Location" data-hi="पिकअप स्थान">Pickup Location</label>
-          <input id="pickup" required placeholder="Enter pickup location">
+          <label data-en="Service Needed" data-hi="आवश्यक सेवा">Service Needed</label>
+          <select id="serviceType" required>
+            <option value="Car & Taxi Service">Car / Taxi Service</option>
+            <option value="Wedding Cars Only">Wedding Cars Only</option>
+            <option value="Photography & Videography Only">Photography &amp; Videography Only</option>
+            <option value="Both Cars & Photography Combo">Both Cars &amp; Photography Combo</option>
+          </select>
         </div>
 
         <div class="field">
-          <label data-en="Drop Location" data-hi="ड्रॉप स्थान">Drop Location</label>
-          <input id="drop" required placeholder="Enter drop location">
+          <label data-en="Location / Venue" data-hi="स्थान / वेन्यू">Location / Venue</label>
+          <input id="pickup" required placeholder="Pickup location or Venue address">
         </div>
 
         <div class="field">
-          <label data-en="Journey Date" data-hi="यात्रा की तारीख">Journey Date</label>
+          <label data-en="Drop / Destination (Optional)" data-hi="ड्रॉप स्थान (यदि लागू हो)">Drop / Destination</label>
+          <input id="drop" placeholder="Enter drop location if taxi">
+        </div>
+
+        <div class="field">
+          <label data-en="Date of Event / Ride" data-hi="तारीख (इवेंट / यात्रा)">Date of Event / Ride</label>
           <input type="date" id="date" required>
         </div>
 
         <div class="field">
-          <label data-en="Vehicle Type" data-hi="गाड़ी का प्रकार">Vehicle Type</label>
-          <select id="vehicle" required>
-            <option value="">Select Vehicle</option>
-            <option>Sedan</option>
-            <option>SUV</option>
-            <option>Innova</option>
-            <option>Ertiga</option>
-            <option>Tempo Traveller</option>
+          <label data-en="Vehicle Type (If Cars Needed)" data-hi="गाड़ी का प्रकार (यदि कार चाहिए)">Vehicle Type</label>
+          <select id="vehicle">
+            <option value="None / Not Required">Not Required</option>
+            <option value="Decorated Wedding Car">Decorated Wedding Car</option>
+            <option value="Luxury Sedan">Luxury Sedan</option>
+            <option value="Luxury SUV">Luxury SUV</option>
+            <option value="Sedan">Sedan</option>
+            <option value="SUV">SUV</option>
+            <option value="Innova">Innova</option>
+            <option value="Ertiga">Ertiga</option>
+            <option value="Tempo Traveller">Tempo Traveller</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label data-en="Photography Type (If Photo Needed)" data-hi="फोटोग्राफी का प्रकार">Photography Type</label>
+          <select id="photoType">
+            <option value="None / Not Required">Not Required</option>
+            <option value="Wedding & Reception Shoot">Wedding &amp; Reception Shoot</option>
+            <option value="Pre-Wedding Shoot">Pre-Wedding Shoot</option>
+            <option value="Cinematic & Drone Video">Cinematic &amp; Drone Video</option>
+            <option value="Birthday & Party Event">Birthday &amp; Event Shoot</option>
+            <option value="Portfolio & Model Shoot">Portfolio &amp; Model Shoot</option>
           </select>
         </div>
 
@@ -641,29 +751,32 @@ footer a {
   <div class="about-grid">
 
     <img class="about-image"
-      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000"
-      alt="Travel destination">
+      src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1000"
+      alt="Wedding Travel and Photography">
 
     <div class="about-text">
-      <div class="eyebrow">ABOUT OUR COMPANY</div>
+      <div class="eyebrow" data-en="ABOUT OUR COMPANY" data-hi="हमारी कंपनी के बारे में">ABOUT OUR COMPANY</div>
 
-      <h2 data-en="A Better Way to Travel"
-          data-hi="यात्रा का एक बेहतर अनुभव">
-        A Better Way to Travel
+      <h2 data-en="Led by DKR SINGH — Travel & Photography"
+          data-hi="डीकेआर सिंह (DKR SINGH) के नेतृत्व में — यात्रा और फोटोग्राफी">
+        Led by DKR SINGH — Travel &amp; Photography
       </h2>
 
-      <p data-en="Patna Global Cabs is focused on providing convenient travel options in Patna, Bihar. Choose from our vehicle range for local journeys, airport transfers and outstation travel."
-         data-hi="पटना ग्लोबल कैब्स पटना, बिहार में सुविधाजनक यात्रा विकल्प प्रदान करने पर केंद्रित है। लोकल यात्रा, एयरपोर्ट ट्रांसफर और आउटस्टेशन यात्रा के लिए अपनी पसंद की गाड़ी चुनें।">
-        Patna Global Cabs is focused on providing convenient
-        travel options in Patna, Bihar. Choose from our vehicle
-        range for local journeys, airport transfers and
-        outstation travel.
+      <p data-en="Founded and managed by DKR SINGH in Patna, Bihar, Patna Global Cabs offers a complete solution for travel and celebrations. From luxury wedding cars, guest mobility, airport transfers and local rides to professional wedding photography, pre-wedding shoots, and video coverage."
+         data-hi="पटना, बिहार में डीकेआर सिंह (DKR SINGH) द्वारा संचालित पटना ग्लोबल कैब्स यात्रा और शादी-समारोहों के लिए संपूर्ण समाधान प्रदान करता है। लग्ज़री वेडिंग कार, आउटस्टेशन कैब और एयरपोर्ट ट्रांसफर के साथ-साथ शादी की फोटोग्राफी, प्री-वेडिंग शूट और सिनेमैटिक वीडियो कवरेज की भी बेहतरीन सुविधा।">
+        Founded and managed by DKR SINGH in Patna, Bihar, Patna Global Cabs offers a complete solution for travel and celebrations. From luxury wedding cars, guest mobility, airport transfers and local rides to professional wedding photography, pre-wedding shoots, and video coverage.
       </p>
+
+      <div class="credential-note">
+        <strong data-en="Proprietor / Founder:" data-hi="संस्थापक / संचालक:">Proprietor / Founder:</strong> DKR SINGH &nbsp;|&nbsp;
+        <strong>UDYAM:</strong> UDYAM-BR-24-0061772 &nbsp;|&nbsp;
+        <strong>Web:</strong> patnaglobalcabs.in
+      </div>
 
       <br>
       <a href="#services" class="btn"
-         data-en="EXPLORE SERVICES"
-         data-hi="सेवाएँ देखें">EXPLORE SERVICES</a>
+         data-en="OUR SERVICES"
+         data-hi="हमारी सेवाएँ देखें">OUR SERVICES</a>
     </div>
 
   </div>
@@ -674,50 +787,50 @@ footer a {
 <section class="services" id="services">
 
   <div class="section-head">
-    <small>WHAT WE OFFER</small>
-    <h2 data-en="Our Services" data-hi="हमारी सेवाएँ">Our Services</h2>
-    <p data-en="Travel solutions designed around your journey."
-       data-hi="आपकी यात्रा के लिए सुविधाजनक विकल्प।">
-      Travel solutions designed around your journey.
+    <small data-en="WHAT WE OFFER" data-hi="हमारी सेवाएँ">WHAT WE OFFER</small>
+    <h2 data-en="Our Premium Services" data-hi="हमारी प्रीमियम सेवाएँ">Our Premium Services</h2>
+    <p data-en="Travel and photography solutions tailored for every occasion."
+       data-hi="हर अवसर के लिए आपकी पसंदीदा कारें और फोटोग्राफी पैकेज।">
+      Travel and photography solutions tailored for every occasion.
     </p>
   </div>
 
   <div class="grid">
 
     <div class="service-card">
-      <div class="service-icon">🚕</div>
-      <h3>Local Taxi</h3>
-      <p>Convenient city travel within Patna.</p>
+      <div class="service-icon">💍</div>
+      <h3 data-en="Wedding & Baraat Cars" data-hi="शादी और बारात की कारें">Wedding &amp; Baraat Cars</h3>
+      <p data-en="Decorated cars, luxury sedans & guest transport for weddings." data-hi="शादी के लिए सजी हुई कारें, लग्ज़री सेडान और बारात की गाड़ियाँ।">Decorated cars, luxury sedans &amp; guest transport for weddings.</p>
     </div>
 
     <div class="service-card">
-      <div class="service-icon">✈️</div>
-      <h3>Airport Transfers</h3>
-      <p>Airport pickup and drop enquiries.</p>
+      <div class="service-icon">📸</div>
+      <h3 data-en="Wedding Photography" data-hi="वेडिंग फोटोग्राफी">Wedding Photography</h3>
+      <p data-en="Professional photography & videography for wedding ceremonies." data-hi="शादी, जयमाला और रिसेप्शन के लिए प्रोफेशनल फोटोग्राफी और वीडियो।">Professional photography &amp; videography for wedding ceremonies.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🎥</div>
+      <h3 data-en="Pre-Wedding & Drone Shoots" data-hi="प्री-वेडिंग और ड्रोन शूट">Pre-Wedding &amp; Drone Shoots</h3>
+      <p data-en="Cinematic pre-wedding films, drone video coverage & candid shots." data-hi="सिनेमैटिक प्री-वेडिंग शूट, ड्रोन वीडियो और कैंडिड फोटोग्राफी।">Cinematic pre-wedding films, drone video coverage &amp; candid shots.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🚕</div>
+      <h3 data-en="Local & Airport Cabs" data-hi="लोकल और एयरपोर्ट कैब">Local &amp; Airport Cabs</h3>
+      <p data-en="Reliable taxi service in Patna and airport pickup/drop." data-hi="पटना में लोकल राइड्स और एयरपोर्ट पिकअप व ड्रॉप की सुविधा।">Reliable taxi service in Patna and airport pickup/drop.</p>
     </div>
 
     <div class="service-card">
       <div class="service-icon">🌍</div>
-      <h3>Outstation Trips</h3>
-      <p>Plan journeys to destinations outside Patna.</p>
+      <h3 data-en="Outstation Trips" data-hi="आउटस्टेशन यात्रा">Outstation Trips</h3>
+      <p data-en="Outstation cab bookings with experienced drivers." data-hi="अनुभवी ड्राइवरों के साथ आउटस्टेशन कार बुकिंग।">Outstation cab bookings with experienced drivers.</p>
     </div>
 
     <div class="service-card">
-      <div class="service-icon">👨‍👩‍👧‍👦</div>
-      <h3>Family Travel</h3>
-      <p>Vehicle options for family journeys.</p>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">💼</div>
-      <h3>Business Travel</h3>
-      <p>Enquire about travel for business needs.</p>
-    </div>
-
-    <div class="service-card">
-      <div class="service-icon">🚌</div>
-      <h3>Group Travel</h3>
-      <p>Tempo Traveller options for group journeys.</p>
+      <div class="service-icon">🎉</div>
+      <h3 data-en="Event & Party Shoots" data-hi="इवेंट और पार्टी फोटोग्राफी">Event &amp; Party Shoots</h3>
+      <p data-en="Photography and video services for birthdays, anniversaries & corporate events." data-hi="बर्थडे, एनिवर्सरी और कॉर्पोरेट इवेंट्स के लिए फोटो-वीडियो सर्विस।">Photography and video services for birthdays, anniversaries &amp; corporate events.</p>
     </div>
 
   </div>
@@ -728,41 +841,87 @@ footer a {
 <section id="fleet">
 
   <div class="section-head">
-    <small>TRAVEL YOUR WAY</small>
-    <h2>Our Fleet</h2>
-    <p>Choose a vehicle for your journey.</p>
+    <small data-en="FLEET SELECTION" data-hi="गाड़ियों की सूची">FLEET SELECTION</small>
+    <h2 data-en="All Available Cars" data-hi="सभी उपलब्ध कारें">All Available Cars</h2>
+    <p data-en="Choose the right vehicle for your journey or special day." data-hi="अपनी यात्रा या शादी के लिए पसंदीदा गाड़ी चुनें।">Choose the right vehicle for your journey or special day.</p>
   </div>
 
   <div class="fleet-grid">
 
     <div class="fleet-card">
+      <div class="car">💐</div>
+      <h3 data-en="Wedding Car" data-hi="वेडिंग कार">Wedding Car</h3>
+      <p data-en="Decorated for groom & bride" data-hi="दूल्हा-दुल्हन के लिए सजावटी कार">Decorated for groom &amp; bride</p>
+    </div>
+
+    <div class="fleet-card">
       <div class="car">🚘</div>
-      <h3>Sedan</h3>
-      <p>Comfortable travel option</p>
+      <h3 data-en="Luxury Sedan" data-hi="लग्ज़री सेडान">Luxury Sedan</h3>
+      <p data-en="VIP & Executive comfort" data-hi="VIP और आरामदायक सफर">VIP &amp; Executive comfort</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">🚗</div>
+      <h3 data-en="Sedan" data-hi="सेडान">Sedan</h3>
+      <p data-en="Dzire / Etios type" data-hi="डिजायर / एटियोस प्रकार">Dzire / Etios type</p>
     </div>
 
     <div class="fleet-card">
       <div class="car">🚙</div>
-      <h3>SUV</h3>
-      <p>Spacious travel option</p>
+      <h3 data-en="SUV / Ertiga" data-hi="SUV / अर्टिगा">SUV / Ertiga</h3>
+      <p data-en="Spacious 6-7 seaters" data-hi="6-7 सीटर गाड़ियाँ">Spacious 6-7 seaters</p>
     </div>
 
     <div class="fleet-card">
       <div class="car">🚐</div>
-      <h3>Innova</h3>
-      <p>Family travel option</p>
-    </div>
-
-    <div class="fleet-card">
-      <div class="car">🚐</div>
-      <h3>Ertiga</h3>
-      <p>Comfortable group travel</p>
+      <h3>Innova Crysta</h3>
+      <p data-en="Premium family travel" data-hi="प्रीमियम फैमिली सफर">Premium family travel</p>
     </div>
 
     <div class="fleet-card">
       <div class="car">🚌</div>
       <h3>Tempo Traveller</h3>
-      <p>Group journey option</p>
+      <p data-en="For baraat & big groups" data-hi="बारात और बड़े ग्रुप के लिए">For baraat &amp; big groups</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PHOTOGRAPHY SECTION -->
+
+<section id="photography" style="background: white;">
+
+  <div class="section-head">
+    <small data-en="CAPTURE THE MEMORIES" data-hi="यादों को संजोएं">CAPTURE THE MEMORIES</small>
+    <h2 data-en="Photography Services" data-hi="फोटोग्राफी सेवाएँ">Photography Services</h2>
+    <p data-en="High quality photos, videos, album design and cinematic films." data-hi="हाई क्वालिटी फोटोग्राफी, वीडियो, एल्बम डिज़ाइन और सिनेमैटिक शूट।">High quality photos, videos, album design and cinematic films.</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="fleet-card">
+      <div class="car">👰🏻‍♀️</div>
+      <h3 data-en="Pre-Wedding Shoot" data-hi="प्री-वेडिंग शूट">Pre-Wedding Shoot</h3>
+      <p data-en="Romantic location shoots with video teasers" data-hi="खूबसूरत लोकेशन पर रोमांटिक फोटो व वीडियो शूट">Romantic location shoots with video teasers</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">📸</div>
+      <h3 data-en="Candid Photography" data-hi="कैंडिड फोटोग्राफी">Candid Photography</h3>
+      <p data-en="Natural and artistic wedding moments" data-hi="शादी के ख़ास लम्हों की खूबसूरत तस्वीरें">Natural and artistic wedding moments</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">🚁</div>
+      <h3 data-en="Drone & Cinematic Film" data-hi="ड्रोन और सिनेमैटिक फिल्म">Drone &amp; Cinematic Film</h3>
+      <p data-en="4K drone view & HD wedding film" data-hi="4K ड्रोन व्यू और एचडी वेडिंग फिल्म">4K drone view &amp; HD wedding film</p>
+    </div>
+
+    <div class="fleet-card">
+      <div class="car">📖</div>
+      <h3 data-en="Premium Photobooks" data-hi="प्रीमियम फोटो एल्बम">Premium Photobooks</h3>
+      <p data-en="Custom designed wedding albums" data-hi="कस्टम डिज़ाइनर वेडिंग एल्बम">Custom designed wedding albums</p>
     </div>
 
   </div>
@@ -774,29 +933,29 @@ footer a {
 <section class="safety" id="safety">
 
   <div class="section-head">
-    <small>TRAVEL WITH CONFIDENCE</small>
-    <h2>Your Safety Matters</h2>
-    <p>We believe every journey should be planned with care.</p>
+    <small data-en="TRUSTED QUALITY" data-hi="भरोसेमंद सेवा">TRUSTED QUALITY</small>
+    <h2 data-en="Why Choose Us?" data-hi="हमें क्यों चुनें?">Why Choose Us?</h2>
+    <p data-en="Punctual car services and skilled photography team for seamless celebrations." data-hi="समय पर कार सर्विस और बेहतरीन फोटोग्राफी टीम का अनुभव।">Punctual car services and skilled photography team for seamless celebrations.</p>
   </div>
 
   <div class="grid">
 
     <div class="safety-card">
       <div class="service-icon">🛡️</div>
-      <h3>Safety First</h3>
-      <p>Passenger safety is an important priority.</p>
+      <h3 data-en="Clean & Safe Cars" data-hi="साफ और सुरक्षित गाड़ियाँ">Clean &amp; Safe Cars</h3>
+      <p data-en="Well maintained fleet with polite drivers." data-hi="साफ-सुथरी गाड़ियाँ और अनुभवी ड्राइवर्स।">Well maintained fleet with polite drivers.</p>
     </div>
 
     <div class="safety-card">
-      <div class="service-icon">🚘</div>
-      <h3>Vehicle Care</h3>
-      <p>We emphasize vehicle condition and cleanliness.</p>
+      <div class="service-icon">🎥</div>
+      <h3 data-en="Professional Cameramen" data-hi="प्रोफेशनल कैमरा टीम">Professional Cameramen</h3>
+      <p data-en="Experienced photographers & HD equipment." data-hi="बेहतरीन कैमरों के साथ प्रोफेशनल फोटोग्राफर्स।">Experienced photographers &amp; HD equipment.</p>
     </div>
 
     <div class="safety-card">
       <div class="service-icon">🤝</div>
-      <h3>Customer Support</h3>
-      <p>Contact us for booking assistance and enquiries.</p>
+      <h3 data-en="All-in-One Package" data-hi="ऑल-इन-वन पैकेज">All-in-One Package</h3>
+      <p data-en="Get wedding cars and photography in one booking." data-hi="एक ही जगह से कार और फोटोग्राफी दोनों बुक करें।">Get wedding cars and photography in one booking.</p>
     </div>
 
   </div>
@@ -808,21 +967,27 @@ footer a {
 <section id="contact">
 
   <div class="section-head">
-    <small>GET IN TOUCH</small>
-    <h2>Contact Our Team</h2>
-    <p>We are ready to receive your travel enquiry.</p>
+    <small data-en="GET IN TOUCH" data-hi="संपर्क करें">GET IN TOUCH</small>
+    <h2 data-en="Contact Patna Global Cabs" data-hi="हमसे संपर्क करें">Contact Patna Global Cabs</h2>
+    <p data-en="Book your cabs, wedding cars or photography packages today." data-hi="अपनी कार या फोटोग्राफी पैकेज की बुकिंग के लिए कॉल या व्हाट्सऐप करें।">Book your cabs, wedding cars or photography packages today.</p>
   </div>
 
   <div class="contact-box">
-    <h3>Patna Global Cabs</h3>
+    <h3>Patna Global Cabs &amp; Photography</h3>
+    <p><strong data-en="Founder / Proprietor: DKR SINGH" data-hi="संस्थापक / संचालक: डीकेआर सिंह (DKR SINGH)">Founder / Proprietor: DKR SINGH</strong></p>
     <p>📍 Patna, Bihar, India</p>
     <p>📞 +91 91559 33619</p>
-    <p>💬 WhatsApp Booking Enquiries</p>
 
-    <a href="tel:9155933619" class="btn">CALL NOW</a>
+    <div class="contact-meta">
+      <p><strong>UDYAM Registration:</strong> UDYAM-BR-24-0061772</p>
+      <p><strong>Website:</strong> <a href="https://patnaglobalcabs.in" target="_blank" rel="noopener">patnaglobalcabs.in</a></p>
+      <p><strong>Instagram:</strong> <a href="https://www.instagram.com/dkr_singh_84/" target="_blank" rel="noopener">@dkr_singh_84</a></p>
+    </div>
+
+    <a href="tel:9155933619" class="btn" data-en="CALL NOW" data-hi="अभी कॉल करें">CALL NOW</a>
 
     <a href="https://wa.me/919155933619"
-       class="btn">WHATSAPP</a>
+       class="btn" data-en="WHATSAPP" data-hi="व्हाट्सऐप">WHATSAPP</a>
   </div>
 
 </section>
@@ -835,29 +1000,31 @@ footer a {
 
     <div>
       <h3>Patna Global Cabs</h3>
-      <p>Your Journey, Our Responsibility.</p>
-      <p>Premium Travel Experience in Patna, Bihar.</p>
+      <p data-en="Founded by DKR SINGH — Travel, Wedding Cars & Photography." data-hi="संस्थापक: डीकेआर सिंह (DKR SINGH) — यात्रा, शादी की कारें और फोटोग्राफी।">Founded by DKR SINGH — Travel, Wedding Cars &amp; Photography.</p>
+      <p class="footer-udyam">UDYAM: UDYAM-BR-24-0061772</p>
     </div>
 
     <div>
-      <h3>Quick Links</h3>
+      <h3 data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h3>
       <a href="#home">Home</a>
       <a href="#about">About Us</a>
       <a href="#services">Services</a>
-      <a href="#fleet">Our Fleet</a>
+      <a href="#fleet">All Cars</a>
+      <a href="#photography">Photography</a>
     </div>
 
     <div>
-      <h3>Contact</h3>
-      <a href="tel:9155933619">9155933619</a>
-      <a href="https://wa.me/919155933619">WhatsApp</a>
-      <p>Patna, Bihar, India</p>
+      <h3 data-en="Official & Social" data-hi="ऑफिशियल और सोशल">Official &amp; Social</h3>
+      <a href="https://patnaglobalcabs.in" target="_blank" rel="noopener">patnaglobalcabs.in</a>
+      <a href="https://www.instagram.com/dkr_singh_84/" target="_blank" rel="noopener">Instagram: @dkr_singh_84</a>
+      <a href="tel:9155933619">Call: 9155933619</a>
+      <a href="https://wa.me/919155933619" target="_blank" rel="noopener">WhatsApp Booking</a>
     </div>
 
   </div>
 
   <div class="copyright">
-    © 2026 Patna Global Cabs. All Rights Reserved.
+    © 2026 Patna Global Cabs (DKR SINGH) | UDYAM-BR-24-0061772 | patnaglobalcabs.in
   </div>
 
 </footer>
@@ -896,26 +1063,29 @@ document.getElementById("bookingForm")
 
   event.preventDefault();
 
+  const serviceType = document.getElementById("serviceType").value;
   const name = document.getElementById("name").value.trim();
   const phone = document.getElementById("phone").value.trim();
   const pickup = document.getElementById("pickup").value.trim();
   const drop = document.getElementById("drop").value.trim();
   const date = document.getElementById("date").value;
   const vehicle = document.getElementById("vehicle").value;
+  const photoType = document.getElementById("photoType").value;
 
   const message =
-`Hello Patna Global Cabs,
+`Hello Patna Global Cabs & Photography (DKR SINGH | patnaglobalcabs.in),
 
-I want to enquire about a cab booking.
+I want to enquire about a booking:
 
+Service Needed: ${serviceType}
 Name: ${name}
 Mobile: ${phone}
-Pickup: ${pickup}
-Drop: ${drop}
-Date: ${date}
-Vehicle: ${vehicle}
+Location/Venue: ${pickup}
+${drop ? "Drop Location: " + drop + "\n" : ""}Date of Event/Ride: ${date}
+Vehicle Preference: ${vehicle}
+Photography Service: ${photoType}
 
-Please contact me regarding availability and fare.`;
+Please share availability and pricing details.`;
 
   const url =
     "https://wa.me/919155933619?text=" +
